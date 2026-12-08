@@ -12,6 +12,16 @@ Claire Ding, Tianhao Liu, Jiayi Zhao, Shiyue Tao, Jinseo Lee, Anwesha Sanyal, Th
 
 This study integrates single-cell RNA sequencing (scRNA-seq) and bulk RNA sequencing (RNA-seq) data from skin biopsies to identify cell type-specific transcriptional signatures associated with juvenile localized scleroderma (JLS) and evaluate their associations with disease status, clinical disease activity, and molecular phenotypes.
 
+```
+<p align="center">
+  <img src="figure/Figure1_Scleroderma%202026_overview.png" width="90%" alt="Study overview">
+</p>
+
+<p align="center">
+  <em>Figure 1. Overview of the study design and analytical workflow.</em>
+</p>
+```
+
 ## Analysis workflow
 
 The analytical workflow includes:
