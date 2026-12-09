@@ -6,9 +6,9 @@ This repository contains the analysis code associated with the manuscript:
 
 **Single-Cell-Derived Fibroblast and Endothelial Transcriptional Signatures as Candidate Biomarkers of Disease Status and Activity in Juvenile Localized Scleroderma**
 
-Claire Ding, Tianhao Liu, Jiayi Zhao, Shiyue Tao, Jinseo Lee, Anwesha Sanyal, Theresa Hutchins, Elena de Rosas, and Kathryn S. Torok.
+Claire Ding, Tianhao Liu, Jiayi Zhao, Shiyue Tao, Jinseo Lee, Anwesha Sanyal, Theresa Hutchins, Elena de Rosas, and Kathryn S. Torok. Biomedicines. https://www.mdpi.com/2227-9059/14/12/2902
 
-*Accepted for publication in Biomedicines in December 2026.*
+
 
 This study integrates single-cell RNA sequencing (scRNA-seq) and bulk RNA sequencing (RNA-seq) data from skin biopsies to identify cell type-specific transcriptional signatures associated with juvenile localized scleroderma (JLS) and evaluate their associations with disease status, clinical disease activity, and molecular phenotypes.
 
