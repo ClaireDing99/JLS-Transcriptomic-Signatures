@@ -8,7 +8,7 @@ This repository contains the analysis code associated with the manuscript:
 
 Claire Ding, Tianhao Liu, Jiayi Zhao, Shiyue Tao, Jinseo Lee, Anwesha Sanyal, Theresa Hutchins, Elena de Rosas, and Kathryn S. Torok. Biomedicines. https://www.mdpi.com/2227-9059/14/12/2902
 
-
+The work has also been presented at the ACR Convergence (American College of Rheumatology's annual meeting) in November 2026 (see "ACR Poster 2026.pdf" in the main folder).
 
 This study integrates single-cell RNA sequencing (scRNA-seq) and bulk RNA sequencing (RNA-seq) data from skin biopsies to identify cell type-specific transcriptional signatures associated with juvenile localized scleroderma (JLS) and evaluate their associations with disease status, clinical disease activity, and molecular phenotypes.
 
